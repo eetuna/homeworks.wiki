@@ -1,7 +1,7 @@
 ```
 Author: eetuna
-Branch: example-task
-Commit: a67e2d9469f936e3bb46dd6eb758b3d4e01d3674
+Branch: homework_1
+Commit: e260ab0f9d1a3e642e51fbd697454fd3d87f8f16
 ```
 # Test results
 | Homework Name | Task Name | Test Name | Result |
